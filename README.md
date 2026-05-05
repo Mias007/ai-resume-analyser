@@ -20,3 +20,7 @@ PDF Parsing
 
 pip install -r requirements.txt
 streamlit run app.py
+
+## live deploiement
+
+"https://ai-resume-analyser-elym4a4zu9qvpguhlhrxyt.streamlit.app/"
